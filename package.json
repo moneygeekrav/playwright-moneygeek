@@ -14,7 +14,7 @@
     "test:auto-a": "playwright test auto-insurance-flow-a.spec.ts",
     "test:auto-b": "playwright test auto-insurance-flow-b.spec.ts",
     "test:ci": "playwright test --reporter=html,json,junit,github",
-    "test:ci:all": "CI=true playwright test --reporter=html,json,junit,github",
+    "test:ci:all": "cross-env CI=true playwright test --reporter=html,json,junit,github",
     "install:browsers": "playwright install --with-deps chromium",
     "report": "playwright show-report",
     "report:open": "playwright show-report --port=9323",
@@ -31,6 +31,7 @@
   "license": "ISC",
   "devDependencies": {
     "@playwright/test": "^1.56.1",
-    "@types/node": "^24.1.0"
+    "@types/node": "^24.1.0",
+    "cross-env": "^10.1.0"
   }
 }

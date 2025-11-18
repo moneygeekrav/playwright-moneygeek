@@ -179,9 +179,6 @@ test('test', async ({ page }) => {
   await page.getByRole('textbox', { name: 'First Name' }).click();
   await page.getByRole('textbox', { name: 'First Name' }).fill('automation');
   await page.getByRole('textbox', { name: 'Last Name' }).click();
-  await page.getByRole('textbox', { name: 'First Name' }).fill('automationt');
-  await page.getByRole('textbox', { name: 'Last Name' }).fill('ester');
-  await page.getByRole('textbox', { name: 'Last Name' }).press('ControlOrMeta+a');
   await page.getByRole('textbox', { name: 'Last Name' }).fill('tester');
   await expect(page.getByRole('button', { name: 'Continue' })).toBeVisible();
   await page.getByRole('button', { name: 'Continue' }).click();
