@@ -7,3 +7,6 @@ node_modules/
 
 # GitHub Actions (optional - usually you want to track these)
 # .github/
+
+# Playwright
+/playwright/.auth/

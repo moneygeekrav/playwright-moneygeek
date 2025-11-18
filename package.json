@@ -9,17 +9,28 @@
     "test:ui": "playwright test --ui",
     "test:debug": "playwright test --debug",
     "test:home-insurance": "playwright test home-insurance-flow-2.spec.ts",
-    "test:ci": "playwright test --reporter=html,json,junit",
+    "test:home-a": "playwright test home-insurance-flow-a.spec.ts",
+    "test:home-b": "playwright test home-insurance-flow-b.spec.ts",
+    "test:auto-a": "playwright test auto-insurance-flow-a.spec.ts",
+    "test:auto-b": "playwright test auto-insurance-flow-b.spec.ts",
+    "test:ci": "playwright test --reporter=html,json,junit,github",
+    "test:ci:all": "CI=true playwright test --reporter=html,json,junit,github",
     "install:browsers": "playwright install --with-deps chromium",
     "report": "playwright show-report",
     "report:open": "playwright show-report --port=9323",
     "clean": "rm -rf test-results playwright-report"
   },
-  "keywords": ["playwright", "automation", "testing", "insurance", "moneygeek"],
+  "keywords": [
+    "playwright",
+    "automation",
+    "testing",
+    "insurance",
+    "moneygeek"
+  ],
   "author": "Your Name",
   "license": "ISC",
   "devDependencies": {
-    "@playwright/test": "^1.54.1",
+    "@playwright/test": "^1.56.1",
     "@types/node": "^24.1.0"
   }
 }
